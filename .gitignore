@@ -1,3 +1,13 @@
+# Raw and cleaned data - not pushed to GitHub
+data/raw/
+data/cleaned/
+*.csv
+*.xlsx
+*.xls
+
+# OS junk files
+.DS_Store
+Thumbs.db
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
